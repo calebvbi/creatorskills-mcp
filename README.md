@@ -29,7 +29,7 @@ Add to `~/Library/Application Support/Claude/claude_desktop_config.json`:
   "mcpServers": {
     "creatorskills": {
       "command": "npx",
-      "args": ["-y", "creatorskills-mcp"]
+      "args": ["-y", "github:calebvbi/creatorskills-mcp"]
     }
   }
 }
@@ -44,7 +44,7 @@ Add to `~/.cursor/mcp.json`:
   "mcpServers": {
     "creatorskills": {
       "command": "npx",
-      "args": ["-y", "creatorskills-mcp"]
+      "args": ["-y", "github:calebvbi/creatorskills-mcp"]
     }
   }
 }
@@ -58,7 +58,7 @@ Open Cline settings → MCP Servers → Add:
 {
   "creatorskills": {
     "command": "npx",
-    "args": ["-y", "creatorskills-mcp"]
+    "args": ["-y", "github:calebvbi/creatorskills-mcp"]
   }
 }
 ```
