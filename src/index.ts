@@ -71,8 +71,6 @@ type SkillItem = {
   averageRating: number | null;
   reviewCount: number;
   downloadCount: number;
-  minutesSavedPerUse: number;
-  usesPerMonth: number;
   featured: boolean;
   createdAt?: string;
 };
@@ -118,8 +116,6 @@ function formatSkillDetail(skill: SkillItem): string {
       ? `**Rating:** ${skill.averageRating.toFixed(1)}/5 (${skill.reviewCount} reviews)`
       : `**Rating:** No reviews yet`,
     `**Downloads:** ${skill.downloadCount}`,
-    `**Time saved per use:** ~${skill.minutesSavedPerUse} minutes`,
-    `**Typical uses per month:** ${skill.usesPerMonth}`,
     ``,
     `## Description`,
     ``,

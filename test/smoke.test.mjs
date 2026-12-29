@@ -18,8 +18,6 @@ test("built MCP server starts and serves all tools on the supported Node runtime
     averageRating: null,
     reviewCount: 0,
     downloadCount: 0,
-    minutesSavedPerUse: 5,
-    usesPerMonth: 1,
     featured: false,
   };
   const api = createServer((req, res) => {
@@ -52,5 +50,6 @@ test("built MCP server starts and serves all tools on the supported Node runtime
     const result = await client.callTool({ name, arguments: args });
     assert.notEqual(result.isError, true, name);
     assert.match(result.content[0].text, /Test skill/, name);
+    assert.doesNotMatch(result.content[0].text, /undefined/, name);
   }
 });

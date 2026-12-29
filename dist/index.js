@@ -77,8 +77,6 @@ function formatSkillDetail(skill) {
             ? `**Rating:** ${skill.averageRating.toFixed(1)}/5 (${skill.reviewCount} reviews)`
             : `**Rating:** No reviews yet`,
         `**Downloads:** ${skill.downloadCount}`,
-        `**Time saved per use:** ~${skill.minutesSavedPerUse} minutes`,
-        `**Typical uses per month:** ${skill.usesPerMonth}`,
         ``,
         `## Description`,
         ``,
